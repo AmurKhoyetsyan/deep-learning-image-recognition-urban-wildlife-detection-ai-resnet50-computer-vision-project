@@ -89,7 +89,7 @@ The technology applies to **healthcare, security, autonomous driving, and ecolog
     <tbody>
         <tr>
             <td>
-                <video src="" controls preload>
+                <video src="https://github.com/user-attachments/assets/fdbb20fd-f833-4d16-8292-67876f9ac447" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
